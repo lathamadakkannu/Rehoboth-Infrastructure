@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rehoboth</title>
+        <link rel="icon" type="image/png" href="assets/logo.png">
+        <link rel="stylesheet" href="styles/style.css">
+        <script src="scripts/site.js" defer></script>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    </head>
+
+    <body>
+    
+        <div class="homehero">
+            <div class="blue-bg">
+                <div class="headerContent">
+                    <header>
+                        <section>
+                            <div class="navbar-container">
+                                <nav>
+                                    <div class="menu-icon">
+                                        <span class="fas fa-bars"></span>
+                                    </div>
+                                    <div class="logo-img">
+                                        <img src="assets/logo.png" alt="">
+                                    </div>
+                                    <div class="nav-items">
+                                        <li><a href="index.html" class="active">Home</a></li>
+                                        <li><a href="aboutpage.html">About Us</a></li>
+                                        <li><a href="servicepage.html">Service</a></li>
+                                        <li><a href="contactpage.html">Contact Us</a></li>
+                                    </div>
+                                    <a class="get-started" href="contactpage.html#contactForm">Get Started</a>
+                                    <div class="cancel-icon">
+                                        <span class="fas fa-times"></span>
+                                    </div>
+                                </nav>
+                            </div>
+                        </section>
+                    </header>
+                </div>
+        
+                <div class="white-bg"></div>
+            
+                <div class="contact-hero-container">
+                    <div class="contact-content">
+                        <div class="contact-hero-content">
+                            <span class="contact-eyebrow">We’re here to help</span>
+                            <h1>Contact Us</h1>
+                            <p>Tell us about your project and let’s explore how we can help.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="address-container">
+            <div class="address-row">
+
+                <div class="address-col">
+                    <article class="address-card">
+                        <div class="address-img">
+                            <img src="assets/Office.png" alt="">
+                        </div>
+                        <div class="address-info">
+                            <h2>Visit us</h2>
+                            <p>Surandai, Tamil Nadu</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="address-col">
+                    <article class="address-card">
+                        <div class="address-img">
+                            <img src="assets/Phone.png" alt="">
+                        </div>
+                        <div class="address-info">
+                            <h2>Call our team</h2>
+                            <a class="contact-detail-link" href="tel:+911234567890">+91 12345 67890</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="address-col">
+                    <article class="address-card">
+                        <div class="address-img">
+                            <img src="assets/Mail.png" alt="">
+                        </div>
+                        <div class="address-info">
+                            <h2>Email us</h2>
+                            <a class="contact-detail-link" href="mailto:user@gmail.com">user@gmail.com</a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+
+
+        <section class="details-section contact-details-section">
+            <div class="contact-section-heading">
+                <span>Start a conversation</span>
+                <h2>Tell us what you’re planning.</h2>
+                <p>Share a few details and our team will be ready to discuss your construction needs.</p>
+            </div>
+            <div class="details-container">
+                <div class="form-container">
+                    <div class="form-heading">
+                        <span>Project enquiry</span>
+                        <h2>Send us a message</h2>
+                        <p>Complete the form below with a little information about your project.</p>
+                    </div>
+                    <form id="contactForm" novalidate>
+                        <div class="info">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" placeholder="e.g. Alex Morgan" autocomplete="name" maxlength="50" aria-describedby="nameError" required />
+                            <small class="field-error" id="nameError" aria-live="polite"></small>
+                        </div>
+                        <div class="info">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" placeholder="e.g. alex@example.com" autocomplete="email" maxlength="254" aria-describedby="emailError" required />
+                            <small class="field-error" id="emailError" aria-live="polite"></small>
+                        </div>
+                        <div class="info">
+                            <label for="message">How can we help?</label>
+                            <textarea id="message" placeholder="Tell us a little about your project..." maxlength="1000" aria-describedby="messageError" required></textarea>
+                            <small class="field-error" id="messageError" aria-live="polite"></small>
+                        </div>
+                        <div class="form-btn">
+                            <button type="submit">Send Message</button>
+                        </div>
+                        <div class="form-success" id="formSuccess" role="status" aria-live="polite" tabindex="-1" hidden>
+                            <span class="form-success-icon" aria-hidden="true">✓</span>
+                            <div class="form-success-copy">
+                                <strong>Message sent successfully</strong>
+                                <p>Thank you for contacting Rehoboth. We appreciate your message.</p>
+                            </div>
+                            <button class="form-success-dismiss" type="button" aria-label="Dismiss success message">&times;</button>
+                        </div>
+                    </form>
+                </div>
+        
+                <div class="contact-map-panel">
+                    <div class="map-heading">
+                        <span>Find us</span>
+                        <p>Surandai, Tamil Nadu</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe
+                            title="Map showing Surandai, Tamil Nadu"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.497317857321!2d77.40383191535866!3d8.979073892453745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04d7eb7fa86c81%3A0x5c58e5dbf7626e37!2sSurandai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1698748158362!5m2!1sen!2sin"
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <div class="footerContainer">
+            <div class="contactDetails">
+            <div class="footerLogo">
+                <img src="assets/logo.png" alt="Logo" />
+            </div>
+            <p class="footer-info">
+                Rehoboth provides thoughtful construction and infrastructure services, with a focus on quality, safety, and dependable delivery.
+            </p>
+            <div class="footerIcons">
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+            </div>
+        
+            <div class="footerColumn exploreDetail">
+            <h3>Services</h3>
+            <a href="learnmore.html?service=Family%20House%20Developments">Homes</a>
+            <a href="learnmore.html?service=Commercial%20Building%20Developments">Commercial</a>
+            <a href="learnmore.html?service=Sports%20Center%20Developments">Sports</a>
+            <a href="learnmore.html?service=Office%20and%20Tower%20Developments">Offices &amp; Towers</a>
+            <a href="learnmore.html?service=Public%20Facility%20Developments">Public Facilities</a>
+            <a href="learnmore.html?service=Art%20Center%20Developments">Arts &amp; Culture</a>
+            </div>
+        
+            <div class="footerColumn recentDetail">
+            <h3>Company</h3>
+            <a href="index.html" class="active">Home</a>
+            <a href="aboutpage.html">About Us</a>
+            <a href="servicepage.html">Services</a>
+            <a href="contactpage.html">Contact Us</a>
+            </div>
+        
+            <div class="footerColumn contacts">
+            <div class="address">
+                <div class="icon">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                <p class="title">Our Location</p>
+                <p>Contact us to discuss project locations.</p>
+                </div>
+            </div>
+        
+            <div class="address">
+                <div class="icon">
+                    <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                <p class="title">Our Phone</p>
+                <p>+91 12345 67890</p>
+                </div>
+            </div>
+        
+            <div class="address">
+                <div class="icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                <p class="title">Our Email</p>
+                <p>construction@gmail.com</p>
+                </div>
+            </div>
+            </div>
+        </div>
+
+
+        <script>
+            const menuBtn = document.querySelector(".menu-icon span");
+            const cancelBtn = document.querySelector(".cancel-icon");
+            const items = document.querySelector(".nav-items");
+
+            menuBtn.onclick = () => {
+            items.classList.add("active");
+            menuBtn.style.display = "none";
+            cancelBtn.style.display = "block";
+            };
+
+            cancelBtn.onclick = () => {
+            items.classList.remove("active");
+            menuBtn.style.display = "block";
+            cancelBtn.style.display = "none";
+            };
+
+            const contactForm = document.getElementById("contactForm");
+            const formSuccess = document.getElementById("formSuccess");
+            let successTimer = null;
+            const hideFormSuccess = () => {
+                formSuccess.hidden = true;
+                if (successTimer !== null) {
+                    window.clearTimeout(successTimer);
+                    successTimer = null;
+                }
+            };
+            const fields = [
+                {
+                    input: document.getElementById("name"),
+                    wrapper: document.getElementById("name").closest(".info"),
+                    error: document.getElementById("nameError"),
+                    validate() {
+                        const value = this.input.value.trim();
+                        if (!value) return "Please enter your name.";
+                        if (value.length < 2) return "Name must be at least 2 characters.";
+                        if (value.length > this.input.maxLength) return "Name cannot exceed 50 characters.";
+                        if (!/^[\p{L}\p{M}][\p{L}\p{M} .'-]*$/u.test(value)) {
+                            return "Use letters, spaces, apostrophes, or hyphens only.";
+                        }
+                        return "";
+                    }
+                },
+                {
+                    input: document.getElementById("email"),
+                    wrapper: document.getElementById("email").closest(".info"),
+                    error: document.getElementById("emailError"),
+                    validate() {
+                        const value = this.input.value.trim();
+                        if (!value) return "Please enter your email address.";
+                        if (value.length > this.input.maxLength) return "Email cannot exceed 254 characters.";
+                        if (!this.input.checkValidity()) return "Please enter a valid email address.";
+                        return "";
+                    }
+                },
+                {
+                    input: document.getElementById("message"),
+                    wrapper: document.getElementById("message").closest(".info"),
+                    error: document.getElementById("messageError"),
+                    validate() {
+                        if (!this.input.value.trim()) return "Please enter a message.";
+                        if (this.input.value.length > this.input.maxLength) return "Message cannot exceed 1000 characters.";
+                        return "";
+                    }
+                }
+            ];
+            let submitted = false;
+
+            const validateField = (field) => {
+                const errorMessage = field.validate();
+                field.wrapper.classList.toggle("has-error", Boolean(errorMessage));
+                field.input.setAttribute("aria-invalid", String(Boolean(errorMessage)));
+                field.error.textContent = errorMessage;
+                return !errorMessage;
+            };
+
+            fields.forEach((field) => {
+                field.input.addEventListener("input", () => {
+                    hideFormSuccess();
+                    if (submitted || field.wrapper.classList.contains("has-error")) {
+                        validateField(field);
+                    }
+                });
+                field.input.addEventListener("blur", () => validateField(field));
+            });
+
+            contactForm.addEventListener("submit", (event) => {
+                event.preventDefault();
+                hideFormSuccess();
+                submitted = true;
+                const invalidField = fields.find((field) => !validateField(field));
+                if (invalidField) {
+                    invalidField.input.focus();
+                    return;
+                }
+
+                contactForm.reset();
+                submitted = false;
+                fields.forEach((field) => {
+                    field.wrapper.classList.remove("has-error");
+                    field.input.removeAttribute("aria-invalid");
+                    field.error.textContent = "";
+                });
+                formSuccess.hidden = false;
+                formSuccess.focus();
+                successTimer = window.setTimeout(() => {
+                    formSuccess.hidden = true;
+                    successTimer = null;
+                }, 2000);
+            });
+
+            document.querySelector(".form-success-dismiss").addEventListener("click", () => {
+                hideFormSuccess();
+            });
+
+        </script>
+
+    </body>
+</html>
